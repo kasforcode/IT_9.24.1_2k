@@ -1,0 +1,25 @@
+CREATE ROLE rl_client WITH PASSWORD '010708';
+ALTER ROLE rl_client LOGIN;
+GRANT CONNECT ON DATABASE "computer_repair_db" TO rl_client;
+CREATE ROLE role_junior_master WITH PASSWORD '010708';
+ALTER ROLE role_junior_master LOGIN;
+GRANT CONNECT ON DATABASE "computer_repair_db" TO role_junior_master;
+CREATE ROLE role_master WITH PASSWORD '010708';
+ALTER ROLE role_master LOGIN;
+GRANT CONNECT ON DATABASE "computer_repair_db" TO role_master;
+CREATE ROLE role_chief_master WITH PASSWORD '010708';
+ALTER ROLE role_chief_master LOGIN;
+GRANT CONNECT ON DATABASE "computer_repair_db" TO role_chief_master;
+CREATE ROLE role_administrator WITH PASSWORD '010708';
+ALTER ROLE role_administrator LOGIN;
+GRANT CONNECT ON DATABASE "computer_repair_db" TO role_administrator;
+SELECT datname FROM pg_catalog.pg_database
+where datname = 'computer_repair_db';
+SELECT datname FROM pg_catalog.pg_database
+where datname = 'computer_repair_db';
+SELECT datname FROM pg_catalog.pg_database
+where datname = 'computer_repair_db';
+SELECT datname FROM pg_catalog.pg_database
+where datname = 'computer_repair_db';
+SELECT datname FROM pg_catalog.pg_database
+where datname = 'computer_repair_db';
